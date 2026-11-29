@@ -1,7 +1,7 @@
 {
  "team": "gno",
  "teamLabel": "G.N.O.",
- "updated": "2026-11-25T07:18:07.357Z",
+ "updated": "2026-11-29T07:18:18.162Z",
  "players": [
   "Luuk",
   "Michel",
@@ -423,7 +423,7 @@
    "Enrico": "n"
   },
   "G.N.O. vs De Zlatan's": {
-   "Luuk": "a",
+   "Luuk": "g",
    "Michel": "r",
    "Yannik": "g",
    "Godwin": "g",
@@ -449,7 +449,7 @@
    "Enrico": "n"
   },
   "G.N.O. vs Westphal Kozijnen": {
-   "Luuk": "g",
+   "Luuk": "a",
    "Michel": "r",
    "Yannik": "g",
    "Godwin": "g",
@@ -494,7 +494,7 @@
    "Godwin": "g",
    "Joël": "g",
    "Jeroen": "n",
-   "Klaas": "n",
+   "Klaas": "g",
    "Ernst": "n",
    "Wim": "n",
    "Roel": "n",
@@ -725,6 +725,7 @@
   "G.N.O. vs Westphal Kozijnen": [
    "Ernst",
    "Jeroen",
+   "Luuk",
    "Klaas"
   ],
   "G.N.O. vs zv De Zware Jongens": [
@@ -739,6 +740,7 @@
   "G.N.O. vs De Zlatan's": [
    "Ernst",
    "Jeroen",
+   "Luuk",
    "Klaas"
   ],
   "Wsst Hill United vs G.N.O.": [
