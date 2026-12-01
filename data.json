@@ -1,7 +1,7 @@
 {
  "team": "gno",
  "teamLabel": "G.N.O.",
- "updated": "2026-11-29T07:18:18.162Z",
+ "updated": "2026-12-01T07:18:45.372Z",
  "players": [
   "Luuk",
   "Michel",
@@ -432,7 +432,7 @@
    "Klaas": "g",
    "Ernst": "g",
    "Wim": "g",
-   "Roel": "n",
+   "Roel": "g",
    "Enrico": "n"
   },
   "Southern Pearl Rovers vs G.N.O.": {
@@ -739,6 +739,7 @@
   ],
   "G.N.O. vs De Zlatan's": [
    "Ernst",
+   "Roel",
    "Jeroen",
    "Luuk",
    "Klaas"
