@@ -1,7 +1,7 @@
 {
  "team": "gno",
  "teamLabel": "G.N.O.",
- "updated": "2026-12-15T07:16:58.145Z",
+ "updated": "2026-12-21T08:50:15.113Z",
  "players": [
   "Luuk",
   "Michel",
@@ -458,13 +458,13 @@
    "Klaas": "g",
    "Ernst": "g",
    "Wim": "r",
-   "Roel": "n",
+   "Roel": "g",
    "Enrico": "n"
   },
   "Wsst Hill United vs G.N.O.": {
    "Luuk": "g",
    "Michel": "g",
-   "Yannik": "g",
+   "Yannik": "r",
    "Godwin": "g",
    "Joël": "g",
    "Jeroen": "r",
@@ -583,7 +583,7 @@
    "Michel": "g",
    "Yannik": "n",
    "Godwin": "g",
-   "Joël": "g",
+   "Joël": "a",
    "Jeroen": "r",
    "Klaas": "a",
    "Ernst": "n",
@@ -596,7 +596,7 @@
    "Michel": "g",
    "Yannik": "n",
    "Godwin": "r",
-   "Joël": "g",
+   "Joël": "r",
    "Jeroen": "r",
    "Klaas": "a",
    "Ernst": "n",
@@ -609,7 +609,7 @@
    "Michel": "g",
    "Yannik": "n",
    "Godwin": "g",
-   "Joël": "g",
+   "Joël": "r",
    "Jeroen": "r",
    "Klaas": "a",
    "Ernst": "n",
@@ -681,12 +681,23 @@
   ],
   "Eversdijk vs G.N.O.": [
    "Joël",
-   "Roel",
    "Jeroen",
    "Klaas"
   ],
   "Winter BBQ, voetbal en verjaardag Godwin": [
    "Joël"
+  ],
+  "G.N.O. vs zvv Internacional 2": [
+   "Joël",
+   "Jeroen"
+  ],
+  "G.N.O. vs Eversdijk": [
+   "Joël",
+   "Jeroen"
+  ],
+  "G.N.O. vs zvv T.O.V.": [
+   "Joël",
+   "Jeroen"
   ],
   "G.N.O. vs zvv Expres-Boys Breda": [
    "Enrico",
@@ -724,6 +735,7 @@
   ],
   "G.N.O. vs Westphal Kozijnen": [
    "Ernst",
+   "Roel",
    "Wim",
    "Jeroen",
    "Luuk",
@@ -746,7 +758,8 @@
    "Klaas"
   ],
   "Wsst Hill United vs G.N.O.": [
-   "Jeroen"
+   "Jeroen",
+   "Yannik"
   ],
   "Zimmer Biomet vs G.N.O.": [
    "Jeroen"
@@ -764,15 +777,6 @@
    "Jeroen"
   ],
   "Esseboom Advies & FD vs G.N.O.": [
-   "Jeroen"
-  ],
-  "G.N.O. vs zvv T.O.V.": [
-   "Jeroen"
-  ],
-  "G.N.O. vs zvv Internacional 2": [
-   "Jeroen"
-  ],
-  "G.N.O. vs Eversdijk": [
    "Jeroen"
   ],
   "De Zlatan's vs G.N.O.": [
